@@ -1,0 +1,45 @@
+body {
+    font-family: fantasy;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    backround: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    max-width: 400px;
+}
+
+h1 {
+    color: #2c2350;
+    font-size: 40px;
+}
+
+input {
+    padding: 12px;
+    font-size: 18px;
+    width: 200px;
+    margin: 20px 0;
+    border: 2px solid #2c3e50;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button {
+    padding: 16px 30px;
+    background: #2c2350;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 30px;
+}
